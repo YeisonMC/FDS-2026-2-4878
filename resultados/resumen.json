@@ -1,0 +1,156 @@
+{
+  "calidad": {
+    "filas": 44043,
+    "columnas": 20,
+    "faltantes_crudos": {
+      "video_id": 84,
+      "trending_date": 3450,
+      "title": 3533,
+      "channel_title": 3542,
+      "category_id": 3592,
+      "publish_time": 3592,
+      "tags": 3563,
+      "views": 3592,
+      "likes": 3592,
+      "dislikes": 3592,
+      "comment_count": 3592,
+      "thumbnail_link": 3572,
+      "comments_disabled": 3592,
+      "ratings_disabled": 3592,
+      "video_error_or_removed": 3592,
+      "description": 7797,
+      "state": 0,
+      "lat": 0,
+      "lon": 0,
+      "geometry": 0
+    },
+    "duplicados_crudos": 1317,
+    "limpia_filas": 39885,
+    "limpia_cols": 19,
+    "min": "2017-11-14",
+    "max": "2018-06-14",
+    "dias": 205,
+    "videos": 33512,
+    "videos_repetidos": 5466,
+    "categoria_sin_match": {
+      "29": 251
+    },
+    "categorias": 16,
+    "claves_colision": 50,
+    "publicacion_faltante_limpia": 0,
+    "edad_negativa": 0,
+    "sin_canal": 0,
+    "react_desactivadas": 624,
+    "com_desactivados": 430,
+    "removido": 24,
+    "views_p50": 56973.0,
+    "views_p99": 4357520.279999948,
+    "views_max": 100912384,
+    "ultimos_votos": 32963,
+    "ultimos_comentarios": 33133,
+    "log": [
+      {
+        "paso": "Identificador o fecha de tendencia inválidos",
+        "antes": 44043,
+        "excluidas": 4108,
+        "despues": 39935
+      },
+      {
+        "paso": "Categoría, contadores o banderas inválidos",
+        "antes": 39935,
+        "excluidas": 0,
+        "despues": 39935
+      },
+      {
+        "paso": "Apariciones repetidas del mismo video y fecha",
+        "antes": 39935,
+        "excluidas": 50,
+        "despues": 39885
+      }
+    ]
+  },
+  "modelo": {
+    "pares": 5454,
+    "elegibles": 5450,
+    "embargo": 51,
+    "ganador": "Regresión simple",
+    "validation": {
+      "Persistencia": {
+        "MAE": 528381.2374179431,
+        "RMSE": 1501945.7892935784,
+        "R2": 0.48155102044148135
+      },
+      "Regresión simple": {
+        "MAE": 365716.5078487094,
+        "RMSE": 1351189.5965571743,
+        "R2": 0.5804052031403983
+      },
+      "Regresión múltiple": {
+        "MAE": 376634.11961172504,
+        "RMSE": 1378549.4192817688,
+        "R2": 0.5632406731876521
+      },
+      "Ridge α=1": {
+        "MAE": 376590.24445682607,
+        "RMSE": 1378418.8535757451,
+        "R2": 0.5633234023064573
+      },
+      "Ridge α=10": {
+        "MAE": 376196.1194124819,
+        "RMSE": 1377247.3654203853,
+        "R2": 0.5640653307531311
+      },
+      "Ridge α=100": {
+        "MAE": 372368.6995660524,
+        "RMSE": 1365880.572067016,
+        "R2": 0.5712314088452468
+      }
+    },
+    "test": {
+      "Modelo seleccionado": {
+        "MAE": 307195.5693032823,
+        "RMSE": 1343502.5097140758,
+        "R2": 0.7042019732495636
+      },
+      "Persistencia": {
+        "MAE": 416341.6543095459,
+        "RMSE": 1329353.7315551892,
+        "R2": 0.7103994206101505
+      }
+    },
+    "error_medio": 168555.2004805609,
+    "error_mediano_abs": 88661.76081989665,
+    "particiones": {
+      "Entrenamiento": {
+        "n": 3406,
+        "inicio": "2017-11-15",
+        "fin": "2018-03-19"
+      },
+      "Validación": {
+        "n": 914,
+        "inicio": "2018-03-21",
+        "fin": "2018-05-05"
+      },
+      "Prueba": {
+        "n": 1079,
+        "inicio": "2018-05-07",
+        "fin": "2018-06-14"
+      }
+    }
+  },
+  "R8": {
+    "pearson": 0.662183705751513,
+    "spearman": 0.7092134094048675,
+    "n": 33133
+  },
+  "R3_cero": 2,
+  "canales_min": 3082,
+  "versiones": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.9.1",
+    "ipykernel": "7.4.0"
+  }
+}

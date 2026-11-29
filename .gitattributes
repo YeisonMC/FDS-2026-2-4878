@@ -1,0 +1,6 @@
+data/original/* -text
+data/preparada/*.csv -text
+*.docx binary
+*.pdf binary
+*.png binary
+*.pptx binary
